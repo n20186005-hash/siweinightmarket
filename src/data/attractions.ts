@@ -262,5 +262,345 @@ export const attractions = [
     ],
     "extraImage": "",
     "extraImageAlt": ""
+  },
+  {
+    "slug": "fugang-fishing-harbor",
+    "name": "富岡漁港",
+    "english": "Fugang Fishing Harbor",
+    "category": "漁港與離島客運",
+    "address": "950 臺東縣臺東市富岡街297號",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6a/%E5%AF%8C%E5%B2%A1%E6%BC%81%E6%B8%AF.jpg",
+    "imageAlt": "富岡漁港港灣舊照，abon 攝",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:富岡漁港.jpg",
+    "source": "https://www.forest.gov.tw/file/85744#page=85",
+    "source2": "https://www.taiwan.net.tw/m1.aspx?id=9573&sNo=0001016",
+    "accessSource": "https://www.taiwan.net.tw/m1.aspx?id=9573&sNo=0001016",
+    "manager": "臺東縣政府農業處漁業科",
+    "managerDetails": "港區由縣府漁業科主責，離島航班與報到依船公司公告。",
+    "hours": "公共動線依港區現場標示，船班依業者公告",
+    "admission": "散步可走港區公開動線，搭船另購船票",
+    "phone": "縣府漁業科 089-343209",
+    "transport": "沿台11線轉富岡街。由臺東站出發，可查當日往富岡漁港的公車班次；趕船時先排好接駁。",
+    "lead": "沿著公開通行的港邊看漁船進出，也可以在搭船前安排一餐海鮮。",
+    "history": "富岡漁港又稱伽藍漁港，漁業作業與綠島、蘭嶼客運在同一港區運作。",
+    "architecture": "先辨認旅客報到動線與漁業作業區，從公開通道觀察港灣和防波堤。",
+    "scenery": "沿公開通道觀察漁船停泊。回到街上吃飯或搭車續行。",
+    "visit": "建議預留 30–45 分鐘；沿公開通道觀察漁船停泊。",
+    "photo": "在公開通道取景，把船身、港池與山線一起收進畫面。",
+    "extraImage": "",
+    "extraImageAlt": "",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E5%AF%8C%E5%B2%A1%E6%BC%81%E6%B8%AF%20950%20%E8%87%BA%E6%9D%B1%E7%B8%A3%E8%87%BA%E6%9D%B1%E5%B8%82%E5%AF%8C%E5%B2%A1%E8%A1%97297%E8%99%9F",
+    "walkStops": [
+      [
+        "富岡街入口",
+        "先辨認船班報到方向。"
+      ],
+      [
+        "港灣外側",
+        "沿公開通道觀察漁船停泊。"
+      ],
+      [
+        "富岡街",
+        "回到街上吃飯或搭車續行。"
+      ]
+    ],
+    "cautions": [
+      "依現場標示走開放動線。",
+      "回程搭車前先查當日班次。"
+    ],
+    "faq": [
+      [
+        "可以從這裡搭船去哪裡？",
+        "富岡是臺東前往綠島與蘭嶼的搭船點，班次請查船公司。"
+      ],
+      [
+        "沒搭船也值得來嗎？",
+        "可以安排港景與周邊海鮮，散步請留在公共通道。"
+      ],
+      [
+        "導航要輸入哪裡？",
+        "導航可用「950 臺東縣臺東市富岡街297號」的景點入口。"
+      ],
+      [
+        "建議留多少時間？",
+        "第一次到訪可安排 30–45 分鐘。"
+      ],
+      [
+        "開放時間怎麼查？",
+        "公共動線依港區現場標示，船班依業者公告。"
+      ]
+    ]
+  },
+  {
+    "slug": "fugang-geopark",
+    "name": "富岡地質公園（小野柳）",
+    "english": "Fugang Geopark",
+    "category": "海蝕地景",
+    "address": "950 臺東縣臺東市松江路一段500號",
+    "image": "https://www.eastcoast-nsa.gov.tw/Image/28733/?r=1543385943770",
+    "imageAlt": "富岡地質公園的小野柳海岸岩層",
+    "imageCreditUrl": "https://www.eastcoast-nsa.gov.tw/zh-tw/attractions/detail/32/",
+    "source": "https://www.forest.gov.tw/0010012",
+    "source2": "https://www.eastcoast-nsa.gov.tw/zh-tw/attractions/detail/32/",
+    "accessSource": "https://www.eastcoast-nsa.gov.tw/zh-tw/attractions/detail/32/",
+    "manager": "東部海岸國家風景區管理處、臺東市公所",
+    "managerDetails": "縣府是地質公園主管機關，東管處與臺東市公所列為管理維護者。",
+    "hours": "戶外全天開放，遊客中心與展示館另依公告",
+    "admission": "小型車平日 NT$50、假日 NT$60；其他車種見官方公告",
+    "phone": "089-281530",
+    "transport": "由臺東市區沿台11線向北，導航松江路一段500號遊客中心。搭乘海線公車先查小野柳站和回程。",
+    "lead": "從地質展示走到海岸步道，近看蜂窩岩、豆腐岩和起伏的岩層。",
+    "history": "富岡地質公園的岩體位在板塊交界相關地質帶，海蝕與風化讓不同岩層形成鮮明形狀。",
+    "architecture": "先在遊客中心對照模型，再沿正式步道從不同角度比較岩層與海岸線。",
+    "scenery": "沿步道找蜂窩狀和方格狀的岩面。從開放平台拍海景再原路回入口。",
+    "visit": "建議預留 45–75 分鐘；沿步道找蜂窩狀和方格狀的岩面。",
+    "photo": "從步道取景，把近處岩石紋理和遠方海平面放在同一張畫面。",
+    "extraImage": "",
+    "extraImageAlt": "",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E5%AF%8C%E5%B2%A1%E5%9C%B0%E8%B3%AA%E5%85%AC%E5%9C%92%EF%BC%88%E5%B0%8F%E9%87%8E%E6%9F%B3%EF%BC%89%20950%20%E8%87%BA%E6%9D%B1%E7%B8%A3%E8%87%BA%E6%9D%B1%E5%B8%82%E6%9D%BE%E6%B1%9F%E8%B7%AF%E4%B8%80%E6%AE%B5500%E8%99%9F",
+    "walkStops": [
+      [
+        "遊客中心",
+        "先看地質模型與海岸警示。"
+      ],
+      [
+        "正式海岸步道",
+        "沿步道找蜂窩狀和方格狀的岩面。"
+      ],
+      [
+        "觀景區",
+        "從開放平台拍海景再原路回入口。"
+      ]
+    ],
+    "cautions": [
+      "依現場標示走開放動線。",
+      "回程搭車前先查當日班次。"
+    ],
+    "faq": [
+      [
+        "小野柳與加路蘭共用入口嗎？",
+        "小野柳走松江路一段500號遊客中心入口，加路蘭有自己的台11線車道入口。"
+      ],
+      [
+        "雨天還能下到岩岸嗎？",
+        "留在開放步道或遊客中心，海況差時取消岩岸行程。"
+      ],
+      [
+        "導航要輸入哪裡？",
+        "導航可用「950 臺東縣臺東市松江路一段500號」的景點入口。"
+      ],
+      [
+        "建議留多少時間？",
+        "第一次到訪可安排 45–75 分鐘。"
+      ],
+      [
+        "開放時間怎麼查？",
+        "戶外全天開放，遊客中心與展示館另依公告。"
+      ]
+    ]
+  },
+  {
+    "slug": "jialulan-recreation-area",
+    "name": "加路蘭遊憩區",
+    "english": "Jialulan Recreation Area",
+    "category": "海岸草地與公共藝術",
+    "address": "950 臺東縣臺東市台11線加路蘭遊憩區入口",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3b/%E5%8A%A0%E8%B7%AF%E8%98%AD%E9%81%8A%E6%86%A9%E5%8D%80.jpg",
+    "imageAlt": "加路蘭遊憩區海岸實景，Nicole1301 攝",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:加路蘭遊憩區.jpg",
+    "source": "https://www.eastcoast-nsa.gov.tw/zh-tw/attractions/detail/28/",
+    "source2": "https://www.eastcoast-nsa.gov.tw/zh-tw/attractions/detail/28/",
+    "accessSource": "https://www.eastcoast-nsa.gov.tw/zh-tw/attractions/detail/28/",
+    "manager": "東部海岸國家風景區管理處",
+    "managerDetails": "東管處臺東管理站提供遊憩區開放、停車及設施資訊。",
+    "hours": "戶外全天開放",
+    "admission": "小型車平日 NT$30、假日 NT$50；其他車種見官方公告",
+    "phone": "089-281530",
+    "transport": "由富岡往北續行台11線，循加路蘭入口標示駛入。搭海線公車先查停靠站和回程時段。",
+    "lead": "在海風裡走一段草地，把漂流木裝置和太平洋放進同一個畫面。",
+    "history": "加路蘭的草坪、涼亭、解說站與觀景台構成一處可獨立停留的海岸遊憩區。",
+    "architecture": "沿草地邊緣走一圈，留意公共藝術與海岸線在不同角度的關係。",
+    "scenery": "沿步道看漂流木作品。看海岸線後由同一入口離開。",
+    "visit": "建議預留 25–45 分鐘；沿步道看漂流木作品。",
+    "photo": "在人行動線上用海平面當背景，視線低一些可保留草地和裝置的比例。",
+    "extraImage": "",
+    "extraImageAlt": "",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E5%8A%A0%E8%B7%AF%E8%98%AD%E9%81%8A%E6%86%A9%E5%8D%80%20950%20%E8%87%BA%E6%9D%B1%E7%B8%A3%E8%87%BA%E6%9D%B1%E5%B8%82%E5%8F%B011%E7%B7%9A%E5%8A%A0%E8%B7%AF%E8%98%AD%E9%81%8A%E6%86%A9%E5%8D%80%E5%85%A5%E5%8F%A3",
+    "walkStops": [
+      [
+        "台11線入口",
+        "從停車區進入遊憩區。"
+      ],
+      [
+        "草地藝術",
+        "沿步道看漂流木作品。"
+      ],
+      [
+        "觀景台",
+        "看海岸線後由同一入口離開。"
+      ]
+    ],
+    "cautions": [
+      "依現場標示走開放動線。",
+      "回程搭車前先查當日班次。"
+    ],
+    "faq": [
+      [
+        "加路蘭適合停留多久？",
+        "短停可安排約半小時，走草地、看裝置再到觀景台。"
+      ],
+      [
+        "可以先逛小野柳再過來嗎？",
+        "可以沿台11線續行，分別使用兩處入口。"
+      ],
+      [
+        "導航要輸入哪裡？",
+        "導航可用「950 臺東縣臺東市台11線加路蘭遊憩區入口」的景點入口。"
+      ],
+      [
+        "建議留多少時間？",
+        "第一次到訪可安排 25–45 分鐘。"
+      ],
+      [
+        "開放時間怎麼查？",
+        "戶外全天開放。"
+      ]
+    ]
+  },
+  {
+    "slug": "liyu-mountain-trail",
+    "name": "臺東鯉魚山步道",
+    "english": "Liyu Mountain Trail, Taitung",
+    "category": "市區郊山步道",
+    "address": "950 臺東縣臺東市博愛路與桂林北路口",
+    "image": "https://www.forest.gov.tw/Attachments/ArticlePicture/10000351/Img/7aaa94a054e840dc8d4285e324e490b1.jpg",
+    "imageAlt": "臺東鯉魚山步道木階梯",
+    "imageCreditUrl": "https://www.forest.gov.tw/0000351",
+    "source": "https://www.forest.gov.tw/0000351",
+    "source2": "https://recreation.forest.gov.tw/Trail/RT?tr_id=147&typ=2",
+    "accessSource": "https://recreation.forest.gov.tw/Trail/RT?tr_id=147&typ=2",
+    "manager": "林業及自然保育署臺東分署",
+    "managerDetails": "臺東分署負責步道設施維護及通行資訊。",
+    "hours": "建議白天健行，開放路段見山林悠遊網",
+    "admission": "步道免費",
+    "phone": "請洽臺東分署",
+    "transport": "由臺東舊站特區往博愛路、桂林北路口步行；另一入口位於正氣北路109巷，請按進出方向選點。",
+    "lead": "從舊站街區登上城市小山，在鯉眼與鯉首平台看街道和遠方海岸。",
+    "history": "鯉魚山位於臺東舊站後方，步道沿著低山地形連接山頭與觀景台。",
+    "architecture": "走階梯上到觀景台，透過樹隙和山脊平台比較臺東市街與太平洋方向。",
+    "scenery": "沿標示往觀景平台前進。體力許可再續走鯉尾，或沿來路下山。",
+    "visit": "建議預留 45–70 分鐘；沿標示往觀景平台前進。",
+    "photo": "在鯉眼或鯉首平台取景，用近處屋頂帶出市區到海岸的距離。",
+    "extraImage": "",
+    "extraImageAlt": "",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E6%9D%B1%E9%AF%89%E9%AD%9A%E5%B1%B1%E6%AD%A5%E9%81%93%20950%20%E8%87%BA%E6%9D%B1%E7%B8%A3%E8%87%BA%E6%9D%B1%E5%B8%82%E5%8D%9A%E6%84%9B%E8%B7%AF%E8%88%87%E6%A1%82%E6%9E%97%E5%8C%97%E8%B7%AF%E5%8F%A3",
+    "walkStops": [
+      [
+        "博愛路口",
+        "從桂林北路入口看路線圖。"
+      ],
+      [
+        "鯉眼與鯉首",
+        "沿標示往觀景平台前進。"
+      ],
+      [
+        "背嶺",
+        "體力許可再續走鯉尾，或沿來路下山。"
+      ]
+    ],
+    "cautions": [
+      "依現場標示走開放動線。",
+      "回程搭車前先查當日班次。"
+    ],
+    "faq": [
+      [
+        "是花蓮鯉魚潭旁的步道嗎？",
+        "這一頁的入口在臺東市舊站後方，請用臺東市博愛路與桂林北路口導航。"
+      ],
+      [
+        "帶幼兒推車能走到觀景臺嗎？",
+        "主線有階梯，帶推車可改到舊站街區散步。"
+      ],
+      [
+        "導航要輸入哪裡？",
+        "導航可用「950 臺東縣臺東市博愛路與桂林北路口」的景點入口。"
+      ],
+      [
+        "建議留多少時間？",
+        "第一次到訪可安排 45–70 分鐘。"
+      ],
+      [
+        "開放時間怎麼查？",
+        "建議白天健行，開放路段見山林悠遊網。"
+      ]
+    ]
+  },
+  {
+    "slug": "taitung-sugar-factory",
+    "name": "臺東糖廠",
+    "english": "Taitung Sugar Factory",
+    "category": "工業遺產與文創園區",
+    "address": "950 臺東縣臺東市中興路二段191號",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Taiwansugartaitungfactorydiesellocomotive.jpg/1280px-Taiwansugartaitungfactorydiesellocomotive.jpg",
+    "imageAlt": "臺東糖廠糖鐵柴油機車紀錄，billy1125 攝",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Taiwansugartaitungfactorydiesellocomotive.jpg",
+    "source": "https://www.taisugar.com.tw/HOB/CP2.aspx?n=13044",
+    "source2": "https://www.taisugar.com.tw/chinese/Attractions_detail.aspx?n=10048&p=132&s=135&t1=&t2=",
+    "accessSource": "https://www.taisugar.com.tw/chinese/Attractions_detail.aspx?n=10048&p=132&s=135&t1=&t2=",
+    "manager": "台糖公司花東區處",
+    "managerDetails": "台東廠區由台糖花東區處管理，園區個別店家自訂服務時間。",
+    "hours": "園區商家與冰店各有營業時間，出發前查台糖資訊",
+    "admission": "商家消費與活動費用各自公告",
+    "phone": "089-227720",
+    "transport": "從臺東市區走中興路，過馬蘭橋到中興路二段191號。從臺東車站轉乘時，可先查市區巴士站點或搭計程車直達廠區。",
+    "lead": "看糖鐵和工業構件，再沿舊廠房走到手作店家與露天舞臺。",
+    "history": "臺東糖廠於1913年創建，1996年停止製糖，舊工業空間後來陸續整修成文創園區。",
+    "architecture": "留意原儲蔗場天車和露天舞臺的關係，從廠房開口想像甘蔗送進加工區的動線。",
+    "scenery": "沿步道看天車與露天舞臺。按當日營業時間選一間停留。",
+    "visit": "建議預留 45–75 分鐘；沿步道看天車與露天舞臺。",
+    "photo": "在公開通道拍攝天車結構和工業地景，畫面適合保留構件的高度。",
+    "extraImage": "",
+    "extraImageAlt": "",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E6%9D%B1%E7%B3%96%E5%BB%A0%20950%20%E8%87%BA%E6%9D%B1%E7%B8%A3%E8%87%BA%E6%9D%B1%E5%B8%82%E4%B8%AD%E8%88%88%E8%B7%AF%E4%BA%8C%E6%AE%B5191%E8%99%9F",
+    "walkStops": [
+      [
+        "中興路入口",
+        "先辨認公共開放區與店家位置。"
+      ],
+      [
+        "工業地景",
+        "沿步道看天車與露天舞臺。"
+      ],
+      [
+        "文創店家",
+        "按當日營業時間選一間停留。"
+      ]
+    ],
+    "cautions": [
+      "依現場標示走開放動線。",
+      "回程搭車前先查當日班次。"
+    ],
+    "faq": [
+      [
+        "臺東糖廠在都蘭嗎？",
+        "本頁是臺東市中興路二段191號的臺東糖廠。都蘭新東糖廠位於東河鄉。"
+      ],
+      [
+        "冰店在廠區同一個門牌嗎？",
+        "台糖公布的中興蜜鄰店地址是中興路二段202號，先看車流再依合法穿越動線前往。"
+      ],
+      [
+        "導航要輸入哪裡？",
+        "導航可用「950 臺東縣臺東市中興路二段191號」的景點入口。"
+      ],
+      [
+        "建議留多少時間？",
+        "第一次到訪可安排 45–75 分鐘。"
+      ],
+      [
+        "開放時間怎麼查？",
+        "園區商家與冰店各有營業時間，出發前查台糖資訊。"
+      ]
+    ]
   }
 ] as const;
